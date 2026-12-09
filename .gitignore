@@ -1,0 +1,11 @@
+# Собранные бинарники — пересобираются двумя командами csc (см. README «Build from source»)
+*.exe
+*.zip
+*.log
+
+# ОС / редакторы
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
